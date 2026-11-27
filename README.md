@@ -7,3 +7,4 @@
 - Durable execution is 🔥
 - I've done a bunch of web scraping and _usually_ enjoy the cat and mouse game
 - currently [effect](https://effect.website/) pilled
+- Use a different github account at work so the commit graph looks sad ☹️
