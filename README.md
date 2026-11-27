@@ -4,5 +4,6 @@
 - Like stuff in any part of the stack
 - Use AI, but like to think I don't go into the _abuse_ territory
 - distributed systems are cool. Especially when they're actor systems
+- Durable execution is 🔥
 - I've done a bunch of web scraping and _usually_ enjoy the cat and mouse game
 - currently [effect](https://effect.website/) pilled
